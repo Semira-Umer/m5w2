@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "react-hook-form": "^7.92.0",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  }
+}
